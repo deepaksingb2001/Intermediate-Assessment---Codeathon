@@ -10,3 +10,7 @@ Steps ->
 7. Creating Pie Chart, Line Chart, Column Chart and gave Cards for new Measure.
 8. Gave a heading for the DashBoard.
 9. Done some visualization Editing For Attraction.
+10. Adding Drill Down for Line Chart.
+11. Created Calculated Table EastRegionSales - Giving Data of Only East Region.
+12. Created Calculated Column ProfiCostDifference - Giving Difference between Cost and Profit.
+13. Created Calculated Measure TotalProfit - Giving Total Profit Value.
